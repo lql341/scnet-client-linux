@@ -274,5 +274,5 @@ scnet-client-linux/
 
 ## 许可证
 
-本仓库内的脚本与文档采用 MIT 许可，见 [LICENSE](LICENSE)。上游客户端版权归其权利人所有，
+本仓库内的脚本与文档采用 MITNC-1.0 许可，见 [LICENSE](LICENSE)。上游客户端版权归其权利人所有，
 不受该许可影响。

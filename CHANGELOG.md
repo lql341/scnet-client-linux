@@ -90,7 +90,7 @@ The Debian version is `<upstream version>-<packaging revision>`; the packaging r
 
 ### Fixed
 
-- Dark variants of `paper` and `claude` kept the light text tokens, so text rendered nearly invisible
+- Dark variants of `paper` and `sand` kept the light text tokens, so text rendered nearly invisible
   on the dark surfaces. The dark blocks now set `--text`, `--text-secondary`, `--text-tertiary`,
   `--color-ink` and the neutral button tokens alongside the surfaces.
 
@@ -126,7 +126,7 @@ The Debian version is `<upstream version>-<packaging revision>`; the packaging r
 - Extension bundle injected by `scripts/patch-vendor.cjs` from `extensions/`: per-centre usage with a
   fallback to the account payload, a billing panel with CSV export, a transfer and file-task list, a
   connectivity check, a diagnostics report, console entry points, and three themes (`system`, `paper`,
-  `claude`, each with a dark variant). The extension is inactive in the compat renderer that hosts
+  `sand`, each with a dark variant). The extension is inactive in the compat renderer that hosts
   the sign-in shell.
 - `usage.centers` contract documented in [`docs/extension-design.md`](docs/extension-design.md);
   consumption columns appear as soon as the platform provides the method.

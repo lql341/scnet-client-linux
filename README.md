@@ -301,5 +301,5 @@ and compliance with the vendor's terms remains with whoever builds or installs t
 
 ## License
 
-Scripts and documentation in this repository are MIT-licensed — see [LICENSE](LICENSE). The
+Scripts and documentation in this repository are licensed under MITNC-1.0 — see [LICENSE](LICENSE). The
 upstream client remains the property of its owners and is not covered by that license.
